@@ -1,0 +1,82 @@
+# auth
+
+* 登陆
+
+`GET /auth/login`
+
+__参数__
+
+Name | Type | Description
+------ | ----- | ------------
+principal | String | 用户名（可以是nick可以是email）
+password | String | 密码
+remember_me | Interger | 是否记住我，有两个值（0：不记住我，1：记住我）
+
+请求示例
+
+```
+GET /auth/login
+```
+
+__返回数据__
+
+```json
+{
+    "code": 0,
+    "msg": "OK",
+    "data": {
+        "token": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJsb2MiOjAsInN1YiI6ImVjaGlzYW4iLCJlbWEiOjAsImlzcyI6IkRNQ29sbGVjdGlvbiIsImV4cCI6MTUyOTY3ODYyMiwiaWF0IjoxNTI3MDg2NjIyLCJyb2wiOiJST0xFX0FETUlOIn0.iospBtu9OKYddjBTZ2bz2Z0Ynkf3TuQih97JswxOu94OHwuLQ3lZ5FlTQJ377HHKNMFvAtIWt5oR5LYhLSbp6g"
+    }
+}
+```
+
+__失败时返回__
+
+```json
+{
+    "code": 2002,
+    "msg": "账号不存在或密码错误",
+    "data": null
+}
+```
+
+***
+* 登出
+
+`GET /auth/logout`
+
+__参数__
+
+**请求头带上token就OK**
+
+请求示例
+
+```
+GET /auth/logout
+```
+
+__返回数据__
+
+```json
+{
+    "code": 0,
+    "msg": "登出成功",
+    "data": []
+}
+```
+
+__失败时返回__
+
+```json
+{
+    "code": 6001,
+    "msg": "帐号有效期已过，请重新登陆",
+    "data": "http://localhost:8080/auth/logout"
+}
+```
+
+***
+
+* 验证邮箱
+`GET /auth/verify/uid/{uid}/key/{key}`
+
