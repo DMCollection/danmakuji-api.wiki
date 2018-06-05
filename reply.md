@@ -166,3 +166,129 @@ totalSize | 该评论下的回复总数
 pageSize | 每页父级评论的大小
 pageNumber | 当前分页
 parentTotalSize | 该评论下的父级评论总数，分页根据这个，总页数 = parentTotalSize / pageSize
+
+## 获取某一父评论下某一页的子评论
+
+**请求地址**
+
+`GET /replies/son?prid={prid}&pn={pn}`
+
+参数 | 说明
+---- | ----
+prid | 父级评论的id
+pn | 第几页
+
+**请求示例**
+url `http://localhost:8080/replies/son/?prid=4028ef8163caf5fa0163cb50921d0012&pn=1`
+
+**返回结果**
+
+```json
+{
+    "code": 0,
+    "msg": "OK",
+    "data": {
+        "replies": [
+            {
+                "user": {
+                    "uid": "4028e381638d71d1016392b283ac0000",
+                    "nick": "admin",
+                    "face": "",
+                    "sex": "不明"
+                },
+                "reply": {
+                    "replyId": "4028ef8163caf5fa0163cb73f7ed0013",
+                    "content": "test",
+                    "rPage": 1,
+                    "createTime": 1528126765000,
+                    "modifyTime": 1528126765000,
+                    "userId": "4028e381638d71d1016392b283ac0000",
+                    "rStatus": "",
+                    "parentId": "4028ef8163caf5fa0163cb50921d0012",
+                    "isParent": 0,
+                    "rLike": 0,
+                    "rHate": 0,
+                    "epId": 15
+                },
+                "totalSize": 0
+            },
+            {
+                "user": {
+                    "uid": "4028e381638d71d1016392b283ac0000",
+                    "nick": "admin",
+                    "face": "",
+                    "sex": "不明"
+                },
+                "reply": {
+                    "replyId": "4028ef8163caf5fa0163cb741f8c0015",
+                    "content": "回复 @admin :(=・ω・=)",
+                    "rPage": 1,
+                    "createTime": 1528126775000,
+                    "modifyTime": 1528126775000,
+                    "userId": "4028e381638d71d1016392b283ac0000",
+                    "rStatus": "",
+                    "parentId": "4028ef8163caf5fa0163cb50921d0012",
+                    "isParent": 0,
+                    "rLike": 0,
+                    "rHate": 0,
+                    "epId": 15
+                },
+                "totalSize": 0
+            },
+            {
+                "user": {
+                    "uid": "4028e381638d71d1016392b283ac0000",
+                    "nick": "admin",
+                    "face": "",
+                    "sex": "不明"
+                },
+                "reply": {
+                    "replyId": "4028ef8163caf5fa0163cb749f380019",
+                    "content": "回复 @admin :(=・ω・=)",
+                    "rPage": 1,
+                    "createTime": 1528126808000,
+                    "modifyTime": 1528126808000,
+                    "userId": "4028e381638d71d1016392b283ac0000",
+                    "rStatus": "",
+                    "parentId": "4028ef8163caf5fa0163cb50921d0012",
+                    "isParent": 0,
+                    "rLike": 0,
+                    "rHate": 0,
+                    "epId": 15
+                },
+                "totalSize": 0
+            },
+            {
+                "user": {
+                    "uid": "4028e381638d71d1016392b283ac0000",
+                    "nick": "admin",
+                    "face": "",
+                    "sex": "不明"
+                },
+                "reply": {
+                    "replyId": "4028ef8163caf5fa0163cb7445bd0017",
+                    "content": "求求你睡觉吧",
+                    "rPage": 1,
+                    "createTime": 1528131029000,
+                    "modifyTime": 1528126785000,
+                    "userId": "4028e381638d71d1016392b283ac0000",
+                    "rStatus": "",
+                    "parentId": "4028ef8163caf5fa0163cb50921d0012",
+                    "isParent": 0,
+                    "rLike": 0,
+                    "rHate": 0,
+                    "epId": 15
+                },
+                "totalSize": 0
+            }
+        ],
+        "page": {
+            "totalSize": 4,
+            "parentTotalSize": 0,
+            "pageNumber": 1,
+            "pageSize": 10
+        }
+    }
+}
+```
+
