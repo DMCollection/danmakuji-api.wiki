@@ -176,7 +176,7 @@ parentTotalSize | 该评论下的父级评论总数，分页根据这个，总�
 参数 | 说明
 ---- | ----
 prid | 父级评论的id
-pn | 第几页
+pn | 第几页(默认每页只显示10条，当然我也不提供修改的接口)
 
 **请求示例**
 url `http://localhost:8080/replies/son/?prid=4028ef8163caf5fa0163cb50921d0012&pn=1`
