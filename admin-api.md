@@ -1,6 +1,6 @@
 # Token管理
 
-## 获取一登录的用户列表
+## 获取以登录的用户列表
 
 **GET** `/admin/tokens?pn={pn}&ps={ps}`
 
