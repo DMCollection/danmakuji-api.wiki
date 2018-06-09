@@ -9,7 +9,7 @@
 
 * 用户管理
     * [展示用户](https://github.com/DMCollection/danmakuji-api/wiki/admin-api#%E5%B1%95%E7%A4%BA%E6%89%80%E6%9C%89%E7%94%A8%E6%88%B7%E6%A0%B9%E6%8D%AEcreate_time%E7%9A%84%E5%80%92%E5%8F%99%E8%BF%9B%E8%A1%8C%E6%8E%92%E5%BA%8F)
-    * （模糊）查询用户
+    * [查询用户](https://github.com/DMCollection/danmakuji-api/wiki/admin-api#%E6%9F%A5%E8%AF%A2%E7%94%A8%E6%88%B7)
         * 删除（伪）
         * 锁定
         * 提升（撤销）为管理员，系统管理员
