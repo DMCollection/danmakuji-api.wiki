@@ -46,6 +46,54 @@ ps | 页大小 | 每一页获取多少数据（默认值为`20`）
 }
 ```
 
+## 查询用户
+**GET** `/admin/users/nick?nick={nick}&pn={pn}&ps={ps}`
+
+**一般只需要这样就ok了`/admin/users/nick?nick?={nick}`**
+
+请求示例
+`/admin/users/nick?nick=a&pn=1&ps=5`
+
+参数 | 类型 | 说明
+---- | ----| ----
+nick | 昵称 | 昵称
+pn | 页码 | 第几页（默认值为`1`）
+ps | 页大小 | 每一页获取多少数据（默认值为`20`）
+
+返回结果
+```json
+{
+    "code": 0,
+    "msg": "OK",
+    "data": {
+        "page": {
+            "totalSize": 18,
+            "pageSize": 5,
+            "pageNumber": 1
+        },
+        "users": [
+            {
+                "userId": "4028e3816386dd04016386dd3fe90000",
+                "email": "example2333333rr3@email.com",
+                "pwd": "$2a$10$0.qX3pHnJJpfUpx/cpRyMuzd8z1mKGogcMKtJyr.lAg0CAF/dL5YW",
+                "phone": "",
+                "nick": "echisanrrr2333222",
+                "age": 0,
+                "sex": "不明",
+                "face": "",
+                "role": "ROLE_USER",
+                "emailVerified": 0,
+                "phoneVerified": 0,
+                "createTime": 1526976037000,
+                "modifyTime": 1526976037000,
+                "isLock": 0,
+                "lockTime": 0
+            },
+        ]
+    }
+}
+```
+
 ***
 
 
