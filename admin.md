@@ -15,7 +15,7 @@
         * 提升（撤销）为管理员，系统管理员
         * 
 * Token管理
-    * token列表
+    * [获取token列表](https://github.com/DMCollection/danmakuji-api/wiki/_new#%E8%8E%B7%E5%8F%96%E4%B8%80%E7%99%BB%E5%BD%95%E7%9A%84%E7%94%A8%E6%88%B7%E5%88%97%E8%A1%A8)
     * 移除某token
     * 移除内存中已经过期的token（目前可能会相当耗时，日后优化了存储token的数据结构再说好了）
     * 
