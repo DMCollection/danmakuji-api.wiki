@@ -1,3 +1,54 @@
+# 用户管理
+
+## 展示所有用户（根据create_time的倒叙进行排序）
+
+**GET** `/admin/users?pn={pn}&ps={ps}`
+
+参数 | 类型 | 说明
+---- | ----| ----
+pn | 页码 | 第几页（默认值为`1`）
+ps | 页大小 | 每一页获取多少数据（默认值为`20`）
+
+请求示例`/admin/users?pn=2&ps=10`
+
+返回结果
+
+```json
+{
+    "code": 0,
+    "msg": "OK",
+    "data": {
+        "page": {
+            "totalSize": 25,
+            "pageSize": 10,
+            "pageNumber": 2
+        },
+        "users": [
+            {
+                "userId": "4028ef8163cf0eb40163cf9e1c500017",
+                "email": "awefaew@faewf.aef",
+                "pwd": "$2a$10$FXdkh7DokBxXXZyy.OKsoeWyg3rLMpzBs5vVC346QmbTGm1G4O5LK",
+                "phone": "",
+                "nick": "fawef",
+                "age": 0,
+                "sex": "不明",
+                "face": "",
+                "role": "ROLE_USER",
+                "emailVerified": 0,
+                "phoneVerified": 0,
+                "createTime": 1528196636000,
+                "modifyTime": 1528196636000,
+                "isLock": 0,
+                "lockTime": 0
+            },
+        ]
+    }
+}
+```
+
+***
+
+
 # Token管理
 
 ## 获取以登录的用户列表
@@ -6,7 +57,7 @@
 
 参数 | 类型 | 说明
 ---- | ----| ----
-pn | 页码 | 第几页（必要）
+pn | 页码 | 第几页（默认值为`1`）
 ps | 页大小 | 每一页获取多少数据（默认值为`20`）
 
 返回结果
