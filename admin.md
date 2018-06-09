@@ -16,7 +16,7 @@
         * 
 * Token管理
     * [获取token列表](https://github.com/DMCollection/danmakuji-api/wiki/admin-api#%E8%8E%B7%E5%8F%96%E4%B8%80%E7%99%BB%E5%BD%95%E7%9A%84%E7%94%A8%E6%88%B7%E5%88%97%E8%A1%A8)
-    * 移除某token
+    * [删除指定token](https://github.com/DMCollection/danmakuji-api/wiki/admin-api#%E5%88%A0%E9%99%A4%E6%8C%87%E5%AE%9Atoken)
     * 移除内存中已经过期的token（目前可能会相当耗时，日后优化了存储token的数据结构再说好了）
     * 
 * 番剧管理
