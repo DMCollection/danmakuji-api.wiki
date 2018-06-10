@@ -46,6 +46,39 @@ ps | 页大小 | 每一页获取多少数据（默认值为`20`）
 }
 ```
 
+## 获取用户信息（单个）
+**GET** `/admin/users/{uid}`
+
+参数 | 类型 | 说明
+---- | ----| ----
+uid | String | 用户id
+
+返回结果
+
+```json
+{
+    "code": 0,
+    "msg": "OK",
+    "data": {
+        "userId": "4028e381638d71d1016392b283ac0000",
+        "email": "admin@admin.com",
+        "pwd": "$2a$10$6R/pnzs3Ae6OHjTCgrTgTec0yTCvBOHkayGsJOHPr2bKU7aYoeK.u",
+        "phone": "",
+        "nick": "admin",
+        "age": 0,
+        "sex": "不明",
+        "face": "/static/img/zm.jpg",
+        "role": "ROLE_ADMIN",
+        "emailVerified": 0,
+        "phoneVerified": 0,
+        "createTime": 1528640433000,
+        "modifyTime": 1528640433000,
+        "isLock": 1,
+        "lockTime": 1000
+    }
+}
+```
+
 ## 查询用户
 **GET** `/admin/users/nick?nick={nick}&pn={pn}&ps={ps}`
 
