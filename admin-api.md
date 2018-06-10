@@ -110,6 +110,69 @@ ps | 页大小 | 每一页获取多少数据（默认值为`20`）
 }
 ```
 
+## 封禁/解封用户
+**PUT** `/admin/users/{uid}/lock/{action}/{time}`
+
+参数 | 类型 | 说明
+---- | ----| ----
+uid | String | 用户id
+action | Integer | 此参数总共有`2`个取值，分别为`0`,`1`，(0：解封用户，1：封禁用户)
+time | Integer | **单位还没确定（秒？分钟？小时？）** 如果action=0时不填，action=1时才需要填
+
+**封禁**请求示例 `/admin/users/4028ef8163e8ce960163e8d2a9050000/lock/1/1`
+
+返回结果
+```json
+{
+    "code": 0,
+    "msg": "已封禁账号[test],锁定时长为[1]",
+    "data": {
+        "userId": "4028ef8163e8ce960163e8d2a9050000",
+        "email": "t@t.t",
+        "pwd": "$2a$10$Vo3a6pm9rU5X9rYepLl2cunsehuaLE7lO/quhXXRFqGFRJQVqJmiK",
+        "phone": "",
+        "nick": "test",
+        "age": 0,
+        "sex": "不明",
+        "face": "",
+        "role": "ROLE_USER",
+        "emailVerified": 0,
+        "phoneVerified": 0,
+        "createTime": 1528636137000,
+        "modifyTime": 1528636209882,
+        "isLock": 1,
+        "lockTime": 1
+    }
+}
+```
+
+**解封**请求示例 `/admin/users/4028ef8163e8ce960163e8d2a9050000/lock/0`
+```json
+{
+    "code": 0,
+    "msg": "已解封账号[test]",
+    "data": {
+        "userId": "4028ef8163e8ce960163e8d2a9050000",
+        "email": "t@t.t",
+        "pwd": "$2a$10$Vo3a6pm9rU5X9rYepLl2cunsehuaLE7lO/quhXXRFqGFRJQVqJmiK",
+        "phone": "",
+        "nick": "test",
+        "age": 0,
+        "sex": "不明",
+        "face": "",
+        "role": "ROLE_USER",
+        "emailVerified": 0,
+        "phoneVerified": 0,
+        "createTime": 1528636209000,
+        "modifyTime": 1528637068589,
+        "isLock": 0,
+        "lockTime": 0
+    }
+}
+```
+
+
+
 ## 提升（撤销）为管理员，系统管理员，普通用户
 **PUT** `/admin/users/{uid}/role/{action}`
 
@@ -133,8 +196,24 @@ action取值 | 行为
 ```json
 {
     "code": 0,
-    "msg": "已将该用户[ test ]设置为普通用户",
-    "data": []
+    "msg": "已将该用户[test]设置为[普通用户]",
+    "data": {
+        "userId": "4028ef8163e8ce960163e8d2a9050000",
+        "email": "t@t.t",
+        "pwd": "$2a$10$Vo3a6pm9rU5X9rYepLl2cunsehuaLE7lO/quhXXRFqGFRJQVqJmiK",
+        "phone": "",
+        "nick": "test",
+        "age": 0,
+        "sex": "不明",
+        "face": "",
+        "role": "ROLE_USER",
+        "emailVerified": 0,
+        "phoneVerified": 0,
+        "createTime": 1528636093000,
+        "modifyTime": 1528636137408,
+        "isLock": 0,
+        "lockTime": 0
+    }
 }
 ```
 
