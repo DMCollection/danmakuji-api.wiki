@@ -12,7 +12,7 @@
     * [查询用户](https://github.com/DMCollection/danmakuji-api/wiki/admin-api#%E6%9F%A5%E8%AF%A2%E7%94%A8%E6%88%B7)
         * [删除用户](https://github.com/DMCollection/danmakuji-api/wiki/admin-api#%E5%88%A0%E9%99%A4%E6%8C%87%E5%AE%9Aid%E7%9A%84%E7%94%A8%E6%88%B7)
         * 锁定
-        * 提升（撤销）为管理员，系统管理员
+        * [撤销（提升为）管理员](https://github.com/DMCollection/danmakuji-api/wiki/admin-api#%E6%8F%90%E5%8D%87%E6%92%A4%E9%94%80%E4%B8%BA%E7%AE%A1%E7%90%86%E5%91%98%E7%B3%BB%E7%BB%9F%E7%AE%A1%E7%90%86%E5%91%98%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7)
         * 
 * Token管理
     * [获取token列表](https://github.com/DMCollection/danmakuji-api/wiki/admin-api#%E8%8E%B7%E5%8F%96%E4%B8%80%E7%99%BB%E5%BD%95%E7%9A%84%E7%94%A8%E6%88%B7%E5%88%97%E8%A1%A8)
