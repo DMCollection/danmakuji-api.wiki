@@ -220,9 +220,23 @@ action取值 | 行为
 1 | 将该用户设置为管理员(MANAGER)
 2 | 将该用户设置为系统管理员(ADMIN)
 
+参数 | 类型 | 说明
+---- | ---- | ----
+pwd | string | 密码
+
+
+
 请求示例
 
-`/admin/users/4028ef8163e8ce960163e8d2a9050000/role/0`
+url部分 `/admin/users/4028ef8163e8ce960163e8d2a9050000/role/0`
+
+json部分
+
+```json
+{
+    "pwd":"adminPwd"
+}
+```
 
 返回结果
 
