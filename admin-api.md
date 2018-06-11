@@ -152,7 +152,21 @@ uid | String | 用户id
 action | Integer | 此参数总共有`2`个取值，分别为`0`,`1`，(0：解封用户，1：封禁用户)
 time | Integer | **单位还没确定（秒？分钟？小时？）** 如果action=0时不填，action=1时才需要填
 
-**封禁**请求示例 `/admin/users/4028ef8163e8ce960163e8d2a9050000/lock/1/1`
+参数 | 类型 | 说明
+---- | ---- | ----
+pwd | string | 密码
+
+**封禁**请求示例
+
+url: `/admin/users/4028ef8163e8ce960163e8d2a9050000/lock/1/1`
+
+json:
+
+```json
+{
+    "pwd":"adminpwd"
+}
+```
 
 返回结果
 ```json
