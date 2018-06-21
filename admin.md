@@ -1,7 +1,7 @@
 管理部分
 
 具体由以下几部分组成
-* 仪表盘
+* [仪表盘](https://github.com/DMCollection/danmakuji-api/wiki/admin-api#%E4%BB%AA%E8%A1%A8%E7%9B%98)
     * 当前在线人数
     * 注册用户总数
     * 今日新增用户
