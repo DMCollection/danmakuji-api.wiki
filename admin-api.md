@@ -1,3 +1,28 @@
+# 仪表盘
+
+## 获取主要信息
+
+**GET** `/admin/mainInfo`
+
+返回结果
+
+```json
+{
+    "code": 0,
+    "msg": "OK",
+    "data": {
+        "authOnline": 0,
+        "totalVisitors": 1,
+        "newUsers": 1,
+        "totalUsers": 15,
+        "anonOnline": 0,
+        "newReplies": 0,
+        "totalOnline": 0,
+        "visit": 21
+    }
+}
+```
+
 # 用户管理
 
 ## 展示所有用户（根据create_time的倒叙进行排序）
