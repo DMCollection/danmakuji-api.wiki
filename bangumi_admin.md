@@ -229,3 +229,205 @@ __返回数据__
 }
 ```
 
+* __新增番剧信息__
+
+`POST /admin/bangumis`
+
+__参数__
+
+Name | Type | Description
+------ | ----- | ------------
+bangumiName | String | 番剧名称
+episodeTotal | Integer | 番剧总集数
+thumb | String | 番剧缩略图
+
+请求示例：
+```
+POST /bangumis
+{
+	"bangumiName":"新番2",
+	"episodeTotal":"12",
+	"thumb":"/static/x.pic"
+}
+```
+
+__返回数据__
+```
+{
+    "code": 0,
+    "msg": "OK",
+    "data": {
+        "bangumiId": 70,
+        "bangumiName": "新番2",
+        "episodeTotal": 12,
+        "createTime": "2018-05-21T07:31:23.533+0000",
+        "modifyTime": "2018-05-21T07:31:23.533+0000",
+        "thumb": "/static/x.pic"
+    }
+}
+```
+
+__失败返回数据__
+```
+{
+    "code": 5002,
+    "msg": "BangumiName 不能为空",
+    "data": null
+}
+```
+OR
+```
+{
+    "code": 5002,
+    "msg": "集数不能为负数",
+    "data": null
+}
+```
+OR
+```
+{
+    "code": 5002,
+    "msg": "非法参数(插入数据不需要提供id)",
+    "data": null
+}
+```
+OR
+```
+{
+    "code": 5002,
+    "msg": "添加番剧信息失败",
+    "data": null
+}
+```
+
+* __修改指定id的番剧信息__
+
+`PUT /admin/bangumis/{bangumiId}`
+
+__参数__
+
+Name | Type | Description
+------ | ----- | ------------
+bangumiName | String | 番剧名称
+episodeTotal | Integer | 番剧总集数
+thumb | String | 番剧缩略图
+
+__请求示例__
+```
+PUT /admin/bangumis/70
+{
+	"bangumiName":"Darker",
+	"episodeTotal":"200",
+	"thumb":"/static/darker.pic"
+}
+```
+__返回数据__
+```
+{
+    "code": 0,
+    "msg": "OK",
+    "data": {
+        "bangumiId": 70,
+        "bangumiName": "Darker",
+        "episodeTotal": 200,
+        "createTime": "2018-05-21T07:37:40.000+0000",
+        "modifyTime": "2018-05-21T07:49:51.228+0000",
+        "thumb": "/static/darker.pic"
+    }
+}
+```
+__失败返回数据__
+```
+{
+    "code": 5002,
+    "msg": "BangumiName不能为空",
+    "data": null
+}
+```
+OR
+```
+{
+    "code": 5002,
+    "msg": "番剧集数不能为空或负数",
+    "data": null
+}
+```
+OR
+```
+{
+    "code": 5002,
+    "msg": "BangumiId不存在",
+    "data": null
+}
+```
+OR
+```
+{
+    "code": 5002,
+    "msg": "bangumi已存在",
+    "data": []
+}
+```
+OR
+```
+{
+    "code": 5002,
+    "msg": "更新番剧信息失败",
+    "data": null
+}
+```
+
+* __删除指定id的番剧信息__
+
+`DELETE /admin/bangumis/{bangumiId}`
+
+__参数__
+
+__返回数据__
+```
+{
+    "code": 0,
+    "msg": "OK",
+    "data": {
+        "bangumiId": 70,
+        "bangumiName": "Darker",
+        "episodeTotal": 200,
+        "createTime": "2018-05-21T07:37:40.000+0000",
+        "modifyTime": "2018-05-21T07:49:51.000+0000",
+        "thumb": "/static/darker.pic"
+    }
+}
+```
+
+__失败返回数据__
+
+```
+{
+    "code": 1001,
+    "msg": "删除番剧失败",
+    "data": null
+}
+```
+
+* __批量删除指定id的番剧信息__
+
+`DELETE /admin/bangumis`
+
+__参数__
+
+Name | Type | Description | required
+------ | ----- | ------------ | --------
+bangumis | JSON | 番剧信息 | true
+
+请求示例
+`DELETE /admin/bangumis`
+```
+{"bangumis":[
+{"bangumiId":207,"bangumiName":"a21","episodeTotal":1,"createTime":1529296179000,"modifyTime":1529296179000,"thumb":""},{"bangumiId":206,"bangumiName":"a20","episodeTotal":1,"createTime":1529295699000,"modifyTime":1529295699000,"thumb":""}
+]
+}
+```
+__返回数据__
+```
+{code: 0, msg: "批量删除成功",…}
+```
