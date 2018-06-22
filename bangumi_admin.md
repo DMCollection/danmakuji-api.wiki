@@ -231,7 +231,7 @@ __返回数据__
 
 * __获取指定id的番剧信息__
 
-`GET /bangumis/{bangumiId}`
+`GET /admin/bangumis/{bangumiId}`
 
 __参数__
 
