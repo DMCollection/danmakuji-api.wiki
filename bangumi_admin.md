@@ -199,7 +199,7 @@ __返回数据__
 
 请求示例
 ```
-GET /bangumis?bangumiName=番
+GET /bangumis?bangumiName=长
 ```
 通过bangumiName模糊搜索番剧，未提供其它参数，pageNum默认为1，pageSize默认为20
 
@@ -225,6 +225,33 @@ __返回数据__
             "pageSize": 20,
             "pageNumber": 1
         }
+    }
+}
+```
+
+* __获取指定id的番剧信息__
+
+`GET /bangumis/{bangumiId}`
+
+__参数__
+
+请求示例
+```
+`GET /admin/bangumis/178`
+```
+
+__返回数据__
+```
+{
+    "code": 0,
+    "msg": "OK",
+    "data": {
+        "bangumiId": 178,
+        "bangumiName": "Megalo Box",
+        "episodeTotal": 3,
+        "createTime": 1527245259000,
+        "modifyTime": 1527245259000,
+        "thumb": "https://static.mengniang.org/common/thumb/2/29/Megalo_Box_KV.jpg/174px-Megalo_Box_KV.jpg"
     }
 }
 ```
