@@ -11,11 +11,17 @@ pageNum | Integer | 页码 | false
 pageSize | Integer | 页大小 | false
 
 请求示例
-`GET /admin/videos`
+```
+GET /admin/videos
+```
 OR
-`GET /admin/videos?pageNum=1`
+```
+GET /admin/videos?pageNum=1
+```
 OR
-`GET /admin/videos?pageNum=1&pageSize=10`
+```
+GET /admin/videos?pageNum=1&pageSize=10
+```
 
 __返回数据__
 ```
