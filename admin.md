@@ -22,17 +22,17 @@
     * 移除内存中已经过期的token（目前可能会相当耗时，日后优化了存储token的数据结构再说好了）
     * 
 * 番剧管理
-    * 展示番剧信息
+    * [展示番剧信息](https://github.com/DMCollection/danmakuji-api/wiki/bangumi_admin)
     * 添加番剧信息
         * 批量（填写番剧信息直接添加所有分集的数据）
         * 单个（添加单个分集信息）
         * 
-    * 分集管理
+    * [分集管理](https://github.com/DMCollection/danmakuji-api/wiki/episode_admin)
         * 插入新一集
         * 删除某一集
         * 更新某一集信息
-            * 视频（video）管理
-            * 新增视频信息
+            * [视频（video）管理](https://github.com/DMCollection/danmakuji-api/wiki/video_admin)
+            * [新增视频信息](https://github.com/DMCollection/danmakuji-api/wiki/video_admin)
 
 
 * 公告
