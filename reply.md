@@ -99,57 +99,61 @@ pn | Integer | 页数，不填时默认为1
             {
                 "reply": {
                     "user": {
-                        "uId": "4028e381638d71d1016392b283ac0000",
+                        "uid": "4028e381638d71d1016392b283ac0000",
                         "nick": "admin",
-                        "face": "",
+                        "face": "/static/img/zm.jpg",
                         "sex": "不明"
                     },
                     "reply": {
-                        "replyId": "4028e38163a0726a0163a07741860000",
-                        "content": "案件覅我就佛i为 ",
+                        "replyId": "4028ef8163d0660e0163d07ef9b40001",
+                        "content": "(ﾟДﾟ≡ﾟдﾟ)!?",
                         "rPage": 1,
-                        "createTime": 1527405560000,
-                        "modifyTime": 1527405560000,
+                        "createTime": 1528211372000,
+                        "modifyTime": 1528211372000,
                         "userId": "4028e381638d71d1016392b283ac0000",
                         "rStatus": "",
                         "parentId": "",
                         "isParent": 1,
                         "rLike": 0,
                         "rHate": 0,
-                        "epId": 14
-                    }
+                        "epId": 6
+                    },
+                    "totalSize": 0,
+                    "likeStatus": 0
                 },
-                "replies": [  如果有回复 这里就会有数据，没有的话则[]
-                    {
-                        "user": {
-                            "uId": "4028e3816386ea9b016386f56cf50004",
-                            "nick": "dick",
-                            "face": "",
-                            "sex": "不明"
-                        },
-                        "reply": {
-                            "replyId": "4028e38163a090b80163a0b5cfb20000",
-                            "content": "回复 ",
-                            "rPage": 1,
-                            "createTime": 1527409660000,
-                            "modifyTime": 1527409660000,
-                            "userId": "4028e3816386ea9b016386f56cf50004",
-                            "rStatus": "",
-                            "parentId": "4028e38163a0726a0163a07741860000",
-                            "isParent": 0,
-                            "rLike": 0,
-                            "rHate": 0,
-                            "epId": 14
-                        },
-                        "totalSize": 0,
-                        "likeStatus": 1
-                    }
-                ]
+                "replies": []
+            },
+            {
+                "reply": {
+                    "user": {
+                        "uid": "4028e381638d71d1016392b283ac0000",
+                        "nick": "admin",
+                        "face": "/static/img/zm.jpg",
+                        "sex": "不明"
+                    },
+                    "reply": {
+                        "replyId": "4028ef8163d0660e0163d07eea550000",
+                        "content": "(^・ω・^ )",
+                        "rPage": 1,
+                        "createTime": 1528211369000,
+                        "modifyTime": 1528211369000,
+                        "userId": "4028e381638d71d1016392b283ac0000",
+                        "rStatus": "",
+                        "parentId": "",
+                        "isParent": 1,
+                        "rLike": 0,
+                        "rHate": 0,
+                        "epId": 6
+                    },
+                    "totalSize": 0,
+                    "likeStatus": 0
+                },
+                "replies": []
             }
         ],
         "page": {
             "totalSize": 2,
-            "parentTotalSize": 1,
+            "parentTotalSize": 2,
             "pageNumber": 1,
             "pageSize": 20
         }
