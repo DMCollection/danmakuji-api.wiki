@@ -209,7 +209,8 @@ url `http://localhost:8080/replies/son/?prid=4028ef8163caf5fa0163cb50921d0012&pn
                     "rHate": 0,
                     "epId": 15
                 },
-                "totalSize": 0
+                "totalSize": 0,
+                "likeStatus": 1
             },
             {
                 "user": {
@@ -232,7 +233,8 @@ url `http://localhost:8080/replies/son/?prid=4028ef8163caf5fa0163cb50921d0012&pn
                     "rHate": 0,
                     "epId": 15
                 },
-                "totalSize": 0
+                "totalSize": 0,
+                "likeStatus": 1
             },
             {
                 "user": {
@@ -255,7 +257,8 @@ url `http://localhost:8080/replies/son/?prid=4028ef8163caf5fa0163cb50921d0012&pn
                     "rHate": 0,
                     "epId": 15
                 },
-                "totalSize": 0
+                "totalSize": 0,
+                "likeStatus": 1
             },
             {
                 "user": {
@@ -278,7 +281,8 @@ url `http://localhost:8080/replies/son/?prid=4028ef8163caf5fa0163cb50921d0012&pn
                     "rHate": 0,
                     "epId": 15
                 },
-                "totalSize": 0
+                "totalSize": 0,
+                "likeStatus": 1
             }
         ],
         "page": {
