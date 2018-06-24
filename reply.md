@@ -140,7 +140,9 @@ pn | Integer | 页数，不填时默认为1
                             "rLike": 0,
                             "rHate": 0,
                             "epId": 14
-                        }
+                        },
+                        "totalSize": 0,
+                        "likeStatus": 1
                     }
                 ]
             }
