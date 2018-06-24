@@ -1,8 +1,5 @@
 ## 评论
 
-点赞，踩的功能还没啥头绪，目前已经实现了发布评论回复的基础功能，还有消息通知的基础功能，以及评论的分页。
-
-
 
 这里解释一下以下可能会出现误解的地方。
 
@@ -292,3 +289,27 @@ url `http://localhost:8080/replies/son/?prid=4028ef8163caf5fa0163cb50921d0012&pn
 }
 ```
 
+
+## 删除评论
+
+**请求地址** `DELETE /replies/{reply_id}`
+
+## 点赞（不写踩了）
+
+**请求地址** `POST /replies/like/{reply_id}/{action}`
+
+参数 | 类型 | 说明
+---- | ---- | ----
+reply_id | String | 该评论的id
+action | Integer | 点赞的行为，有两个取值(0跟1)，0: 取消点赞，1：点赞
+
+```json
+{
+    "code": 0,
+    "msg": "OK",
+    "data": {
+        "r_like": 1,
+        "reply_id": "4028ef8163cf0eb40163cfcdee510018"
+    }
+}
+```
