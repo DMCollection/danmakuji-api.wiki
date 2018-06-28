@@ -1,3 +1,21 @@
+## 获取消息未读信息
+
+**GET** `/{userId}/countInfo`
+
+```json
+{
+    "code": 0,
+    "msg": "OK",
+    "data": {
+        "total": 0,
+        "system": 0,
+        "at": 0,
+        "like": 0,
+        "reply": 0
+    }
+}
+```
+
 ## 获取回复列表
 
 **GET** `/messages/{user_id}/type/{type}`
