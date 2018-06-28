@@ -323,3 +323,12 @@ action | Integer | 点赞的行为，有两个取值(0跟1)，0: 取消点赞，
     }
 }
 ```
+
+
+## 根据评论id获取评论
+
+**GET** `/replies?rid={reply_id}`
+
+请求示例 `/replies?rid=4028ef816446fc6c01644700d765000b`
+
+响应结果一致
