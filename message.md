@@ -18,12 +18,14 @@
 
 ## 获取回复列表
 
-**GET** `/messages/{user_id}/type/{type}`
+**GET** `/messages/{user_id}/type/{type}?pn=1&ps=20`
 
 参数 | 类型 | 说明
 ---- | ---- | ----
 user_id | |
 type| String | 消息的类型，目前有 `reply`（回复）,`like`（赞）,`system`（系统通知）,`at`（@）
+pn | Integer | 页码，不填 默认为1
+ps | Integer | 页大小，不填 默认为20
 
 请求示例 ``
 
