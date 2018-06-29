@@ -77,6 +77,13 @@ __失败时返回__
 
 ***
 
-* 验证邮箱
-`GET /auth/verify/uid/{uid}/key/{key}`
+
+
+## 验证邮箱
+**GET** `/auth/verify/uid/{uid}/key/{key}`
+
+发送的
+
+`uid` 用户id
+`key` key
 
