@@ -261,8 +261,11 @@ __参数__
 
 Name | Type | Description
 ------ | ----- | ------------
-bangumiId | Integer | 番剧id
+bangumiId | Integer | 番剧id(required)
+pageNum | Integer | 页码
+pageSize | Integer | 页大小
 
+默认为第1页，页大小为20
 请求示例
 `GET /admin/episodes/bid/178`
 
