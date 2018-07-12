@@ -56,6 +56,7 @@ __参数__
 
 Name | Type | Description | required
 ------ | ----- | ------------ | -----
+isMatch | Integer | 是否已匹配，有两个取值,(0:未确认匹配成功,1:已确认匹配) | false
 pageNum | Integer | 页码 | false
 pageSize | Integer | 页大小 | false
 
