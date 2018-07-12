@@ -7,6 +7,7 @@ __参数__
 
 Name | Type | Description | required
 ------ | ----- | ------------ | -----
+isMatch | Interge | 是否匹配(具体取值同下) | false
 pageNum | Integer | 页码 | false
 pageSize | Integer | 页大小 | false
 
