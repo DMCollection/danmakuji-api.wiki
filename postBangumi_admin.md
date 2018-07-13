@@ -35,7 +35,7 @@
     "code": 0,
     "msg": "OK",
     "data": {
-        "postBangumiInfo": [
+        "postBangumi": [
             {
                 "id": 2,
                 "thumb": "",
