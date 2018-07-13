@@ -1,3 +1,4 @@
+## 获取用户提交的番剧信息
 - **请求URL**
 > `/admin/postBangumis`
 
