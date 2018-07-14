@@ -92,3 +92,83 @@
     }
 }
 ```
+
+## 处理用户提交的番剧信息
+- **请求URL**
+> `/admin/postBangumis/{pbId}`
+
+- **请求方式** 
+>**PUT**
+
+- **请求参数**
+>
+ | 请求参数      |     参数类型 | require |  参数说明   |
+| :-------- | :--------| :------ | :------
+| pbId | Long | true | postBangumi的id
+| type | String|  true |  处理类型 (1:已采纳，2:待完善，3: 不采纳)
+| msg |   String |  false | 修改建议，当type!=1时，需要本参数
+
+- **请求示例** `/admin/postBangumis/2`
+>
+```json
+{
+	"type":"1"
+}
+```
+
+- **返回示例**
+>
+```json
+{
+    "code": 0,
+    "msg": "OK",
+    "data": {
+        "id": 2,
+        "bangumiName": "缘之空",
+        "episodeTotal": 6,
+        "thumb": "",
+        "hasZeroIndex": 0,
+        "createTime": 1531403569000,
+        "modifyTime": 1531403569000,
+        "status": "NORMAL",
+        "postBangumiStatus": "SUCCESS",
+        "message": "",
+        "userId": "4028e3816386ea9b016386f4f5d80002",
+        "managerUserId": "4028e3816386ea9b016386f4f5d80002",
+        "isShow": 1
+    }
+}
+```
+
+- **请求示例2** `/admin/postBangumis/11`
+
+```json
+{
+	"type":"2",
+	"msg":"我觉得幼女不行，建议换成御姐"
+}
+```
+
+- **返回示例2**
+```json
+{
+    "code": 0,
+    "msg": "OK",
+    "data": {
+        "id": 11,
+        "bangumiName": "很多幼女战记",
+        "episodeTotal": 22,
+        "thumb": "",
+        "hasZeroIndex": 0,
+        "createTime": 1531498121000,
+        "modifyTime": 1531498121000,
+        "status": "NORMAL",
+        "postBangumiStatus": "NEED_PERFECT",
+        "message": "我觉得幼女不行，建议换成御姐",
+        "userId": "4028e3816386ea9b016386f4f5d80002",
+        "managerUserId": "4028e3816386ea9b016386f4f5d80002",
+        "isShow": 1
+    }
+}
+```
+
