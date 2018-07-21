@@ -257,3 +257,63 @@ __返回数据__
     }
 }
 ```
+
+* __获取播放量最高的番剧__
+
+`GET /bangumis/mostView`
+
+__参数__
+
+__返回数据__
+```
+{
+    "code": 0,
+    "msg": "OK",
+    "data": {
+        "page": {
+            "totalSize": 5,
+            "pageSize": 4,
+            "pageNumber": 1
+        },
+        "bangumi": [
+            {
+                "bangumiId": 2,
+                "bangumiName": "男子高中生的日常",
+                "episodeTotal": 12,
+                "createTime": 1527176369000,
+                "modifyTime": 1532172375000,
+                "thumb": "https://i.imgur.com/imHyxOT.jpg",
+                "viewCount": 1
+            },
+            {
+                "bangumiId": 4,
+                "bangumiName": "145",
+                "episodeTotal": 14,
+                "createTime": 1530374739000,
+                "modifyTime": 1531551115000,
+                "thumb": "https://i.imgur.com/ioS9W1r.jpg",
+                "viewCount": null
+            },
+            {
+                "bangumiId": 8,
+                "bangumiName": "245",
+                "episodeTotal": 24,
+                "createTime": 1530374758000,
+                "modifyTime": 1530374758000,
+                "thumb": "https://i.imgur.com/iG9yFus.jpg",
+                "viewCount": null
+            },
+            {
+                "bangumiId": 9,
+                "bangumiName": "245",
+                "episodeTotal": 24,
+                "createTime": 1530374769000,
+                "modifyTime": 1530374769000,
+                "thumb": "https://i.imgur.com/imHyxOT.jpg",
+                "viewCount": null
+            }
+        ]
+    }
+}
+```
+
