@@ -1,0 +1,87 @@
+## 获取任意类型页面下的评论
+- **请求URL**
+> `/v2/replies/`
+
+- **请求方式** 
+>**GET**
+
+- **请求参数**
+> 
+ | 请求参数      |     参数类型 | require |  参数说明   |
+| :-------- | :--------| :------ | :------
+| pn | Integer |  false |  page number
+| oid| Long |  true | 对象id,比如是番剧下的评论，oid=epId,如果是公告下的,oid=noticeId
+| type | Integer | true | 类型，如上面的如果是番剧下的评论type=1,公告下的评论,type=2
+| sort | Integer| false | 排序方法, sort=1 则按照时间排序，sort=2则按点赞排序
+| root | Long| false | 根评论的id，在查询子评论的时候需要使用
+| rpid | Long | false | 需要定位评论位置的时候加上
+
+
+- **请求示例** 请求某个类型对象下的评论
+> `/v2/replies?oid=6&type=1`
+
+- **返回参数**
+
+> 
+| 返回参数      |     参数类型 |   参数说明   |
+| :-------- | :--------| :------ |
+| root|   Long|  父级评论|
+| like |   Long |  点赞数|
+| content|   String|  评论正文|
+| floor| Long| 评论楼层|
+| rpid| Long| 评论id|
+| rcount| Long| 子评论条数
+| like_status | Integer | 用户点赞状态，如果是0则未对该评论进行点赞，1则是已点赞
+| ctime | 时间戳 | 发布评论的时间
+| type | Integer | 评论类型
+
+- **返回示例**
+> 
+
+```json
+{
+    "code": 0,
+    "msg": "OK",
+    "data": {
+        "replies": [
+            {
+                "root": 0,
+                "like": 0,
+                "content": "这准备是第二条父评论，将会有子评论",
+                "floor": 1,
+                "status": 0,
+                "replies": [
+                    {
+                        "root": 1,
+                        "like": 0,
+                        "content": "这是第一条子评论",
+                        "floor": 1,
+                        "status": 0,
+                        "replies": null,
+                        "oid": 6,
+                        "user": {
+                            "uid": 2,
+                            "nick": "echisan",
+                            "sign": null,
+                            "avatar": "https://i.imgur.com/Ft2RBqn.jpg"
+                        },
+                        "uid": 2,
+                        "rpid": 4,
+                        "rcount": 0,
+                        "like_status": 0,
+                        "ctime": 1532661900000,
+                        "type": 1
+                    }
+                ],
+           }
+        ],
+        "hot": null,
+        "top": null,
+        "page": {
+            "totalSize": 25,
+            "pageSize": 20,
+            "pageNumber": 1
+        }
+    }
+}
+```
