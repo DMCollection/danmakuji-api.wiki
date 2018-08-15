@@ -244,3 +244,32 @@ __失败返回数据__
     "data": []
 }
 ```
+
+## 修改邮箱地址
+
+> **`/users/{uid}/email`**
+
+__参数__
+
+Name | Type | Description
+------ | ----- | ------------
+uid | Long | user id
+email | String | 新的邮箱地址
+rcode | String | 验证码
+
+__请求实例__
+**url:** `/user/1/email`
+
+**body:**<br>
+```json
+{
+  "email":"a@q.c",
+  "rcode":"111"
+}
+```
+
+> (1) [获取验证码](https://github.com/DMCollection/danmakuji-api/wiki/auth#%E8%8E%B7%E5%8F%96%E6%9B%B4%E6%8D%A2%E9%82%AE%E7%AE%B1%E6%97%B6%E7%9A%84%E9%AA%8C%E8%AF%81%E7%A0%81)
+
+![image](https://ws1.sinaimg.cn/large/7fa15162ly1fuakcm2bwtj208i0cwwep.jpg)
+
+
