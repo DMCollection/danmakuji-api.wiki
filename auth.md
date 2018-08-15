@@ -93,4 +93,10 @@ __失败时返回__
 
 没有参数，请求就好了，前提是要登陆了的，未登录会403，然后60秒内只能请求1次
 
+邮件里的链接地址是`http://darker.online/#/vemail?userId={uid}&uuid={uuid}`
+通过js将uid跟uuid获取到，并请求
+
+**GET** `/verify/uid/{uid}/key/{uuid}`
+
+之后，只需将data.msg打印出来就o了
 
