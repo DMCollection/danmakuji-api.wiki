@@ -1,29 +1,101 @@
-## 发送评论
+## 获取未读消息的统计信息
 - **请求URL**
-> `/v2/replies/`
+> `/v2/messages/cum`
 
 - **请求方式** 
->**POST**
+>**GET**
+
+- **请求参数**
+> 无
+
+- **请求示例** 
+> `/v2/messages/cum`
+
+- **返回结果**
+> 
+```json
+{
+    "code": 0,
+    "msg": "OK",
+    "data": {
+        "total": 1,
+        "system": 1,
+        "at": 0,
+        "like": 0,
+        "reply": 0
+    }
+}
+```
+
+## 获取消息列表
+- **请求URL**
+> `/v2/messages`
+
+- **请求方式** 
+>**GET**
 
 - **请求参数**
 > 
  | 请求参数      |     参数类型 | require |  参数说明   |
 | :-------- | :--------| :------ | :------
-| oid | Long |  true |  objectId，假如是某一集番剧下的评论，这oid=episodeId
-| type | Integer | true | 类型，如上面的如果是番剧下的评论type=1,公告下的评论,type=2
-| content | String| true | 评论正文
-| root | Integer| false | 父级评论的rpid，假如发送的是父级评论，则该参数不用填写，假如是子评论，则需要带上
+| type | int |  true |  消息类型，目前有(1:回复(不用) 2:回复 3:赞 4:系统通知 5:艾特) eg:type=1
+| pn | Integer | false | 页码，默认位1
+| ps | integer| false | 每页返回的条数
 
-- **请求示例** 发送子评论，假如是父级评论的则省略root字段
-> `/v2/replies`
+- **请求示例**
+> `/v2/messages?type=4`
 
+- **请求结果**
+
+**下面的是系统消息的格式，如果是回复，at或者点赞，自己抓包看看吧，也就publisher会有用户信息而已**
 ```json
 {
-    "oid":1,
-    "type":1,
-    "content":"yyy",
-    "root":233
+    "code": 0,
+    "msg": "OK",
+    "data": {
+        "messages": [
+            {
+                "id": 43,
+                "title": "测试标题",
+                "content": "这是一条只有admin才能看到的消息",
+                "type": 4,
+                "uid": 6,
+                "publisher": null,
+                "createTime": 1534267833000
+            }
+        ],
+        "page": {
+            "totalSize": 1,
+            "pageSize": 20,
+            "pageNumber": 1,
+            "allTotalSize": 0
+        }
+    }
 }
 ```
-- **返回结果**
-> 只会返回一个rpid ，具体是什么自己抓包吧，不写了
+
+## 删除消息（单个）
+- **请求URL**
+> `/v2/messages/{mid}`
+
+- **请求方式** 
+>**DELETE**
+
+- **请求参数**
+> 
+ | 请求参数      |     参数类型 | require |  参数说明   |
+| :-------- | :--------| :------ | :------
+| mid | Ling |  true |  messageId 被删除的消息id
+
+## 获取消息列表
+- **请求URL**
+> `/v2/messages/{mid}`
+
+- **请求方式** 
+>**DELETE**
+
+- **请求参数**
+> 
+ | 请求参数      |     参数类型 | require |  参数说明   |
+| :-------- | :--------| :------ | :------
+| mid | Ling |  true |  messageId 被删除的消息id
