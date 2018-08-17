@@ -272,4 +272,114 @@ __请求实例__
 
 ![image](https://ws1.sinaimg.cn/large/7fa15162ly1fuakcm2bwtj208i0cwwep.jpg)
 
+_______________________
+
+## **忘记密码**
+
+> **流程图**
+> 界面具体可以参考下[B站找回密码](https://passport.bilibili.com/register/findpassword.html#/verify)
+
+![image](https://ws2.sinaimg.cn/large/7fa15162ly1fud0xqeaq5j20bu0jemxx.jpg)
+
+### ①**确认账号**
+
+> **`/pwd/forget/cemail`**
+
+> **POST**
+
+__参数__
+
+Name | Type | Description
+------ | ----- | ------------
+email | String | 需要找回的账号的邮箱地址
+
+__请求实例__
+> **url:** `/pwd/forget/cemail`
+```json
+{
+    "email":"ed@ed.ed"
+}
+```
+
+> **响应结果**
+
+```json
+{
+    "code": 0,
+    "msg": "OK",
+    "data": {
+        "ticket": "265cd2a6b95e4cd697c49a0d46b1af10",
+        "value": "1***@qq.com"
+    }
+}
+```
+
+### ②**获取验证码**
+
+> **`/pwd/forget/vcode`**
+
+> **GET**
+
+__参数__
+
+Name | Type | Description
+------ | ----- | ------------
+ticket | String | 由第一步得到的ticket
+
+> **请求实例**
+> `/users/pwd/forget/vcode?ticket=265cd2a6b95e4cd697c49a0d46b1af10`
+
+> 响应结果
+
+```json
+{
+    "code": 0,
+    "msg": "验证码已发送，请前往目标邮箱查看。",
+    "data": []
+}
+```
+
+### ③**修改密码**
+
+> **`/users/pwd/forget/reset`**
+
+> **PUT**
+
+__参数__
+
+Name | Type | Description
+------ | ----- | ------------
+ticket | String | 由第一步得到的ticket
+pwd | String | 新密码
+rcode | String | 验证码
+
+> **请求实例**
+```json
+{
+	"pwd":"echisan",
+	"ticket":"265cd2a6b95e4cd697c49a0d46b1af10",
+	"rcode":"981334"
+}
+```
+
+> **返回结果**
+> **!!!!注意!!!当响应的code=3002时，需要重新跳回第一步重新进行操作，
+> code==3002,意思是凭证过期，即是ticket(有效期2个小时)过期了，需要在第一步重新申请**
+
+```json
+{
+    "code": 5005,
+    "msg": "该验证码已过期，请重新获取",
+    "data": []
+}
+```
+
+```json
+{
+    "code": 0,
+    "msg": "密码修改成功",
+    "data": []
+}
+```
+
 
