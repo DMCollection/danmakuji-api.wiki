@@ -13,6 +13,7 @@
 | type | Integer | true | 类型，如上面的如果是番剧下的评论type=1,公告下的评论,type=2
 | content | String| true | 评论正文
 | root | Integer| false | 父级评论的rpid，假如发送的是父级评论，则该参数不用填写，假如是子评论，则需要带上
+| tuid | Long | false | 被评论的用户的id，假如发送的是子评论，而且是回复子评论，则需要带上，本次请求应该带上的参数有(oid,type,content,root,tuid)
 
 - **请求示例** 发送子评论，假如是父级评论的则省略root字段
 > `/v2/replies`
