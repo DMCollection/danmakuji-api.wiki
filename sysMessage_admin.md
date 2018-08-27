@@ -119,7 +119,7 @@
 
 ## 删除指定消息id的系统消息
 - **请求URL**
-> `/admin/messages/users`
+> `/admin/messages/users/messages`
 
 - **请求方式** 
 >**DELETE**
@@ -128,7 +128,7 @@
 > 
  | 请求参数      |     参数类型 | require |  参数说明   |
 | :-------- | :--------| :------ | :------
-| ids | 数组 |  true |  发布的消息目标用户id的数组/列表 
+| ids | 数组 |  true |  目标消息的id列表(message_v2的表)
 
 ```json
 {
