@@ -117,3 +117,46 @@
 }
 ```
 
+## 获取系统消息列表
+- **请求URL**
+> `/admin/messages`
+
+- **请求方式** 
+>**GET**
+
+- **请求参数**
+> 
+ | 请求参数      |     参数类型 | require |  参数说明   |
+| :-------- | :--------| :------ | :------
+| pn | int |  false |  page number(defatult=1)
+| ps | int | false | page size (default=50)
+
+- **请求示例** 
+> `/admin/messages?ps=1`
+
+```json
+{
+    "code": 0,
+    "msg": "OK",
+    "data": {
+        "messages": [
+            {
+                "id": 23,
+                "title": "from postman system message",
+                "content": "from postman content",
+                "createTime": 1535299090000,
+                "status": "NORMAL",
+                "publisherUid": 6,
+                "sysMsgTargetType": "ADMIN"
+            }
+        ],
+        "page": {
+            "totalSize": 23,
+            "pageSize": 1,
+            "pageNumber": 1,
+            "allTotalSize": 0
+        }
+    }
+}
+```
+
