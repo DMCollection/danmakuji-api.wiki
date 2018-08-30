@@ -1,6 +1,6 @@
 ## 获取首页信息
 
-> **说明！！必看！！** 为了减少发起的请求，将欢迎语跟推荐合并到一个请求上，ir是推荐列表，is是欢迎语
+> 
 
 - **请求URL**
 > `/index`
@@ -73,12 +73,12 @@
     }
 }
 ```
-## 获取在观看视频的在线用户数量列表（已废弃）
+## 获取在观看视频的在线用户数量列表
 
-> **说明！！必看！！** 为了减少发起的请求，将欢迎语跟推荐合并到一个请求上，ir是推荐列表，is是欢迎语
+> 
 
 - **请求URL**
-> `/index/ov`
+> `/index/online`
 
 - **请求方式** 
 >**GET**
@@ -87,23 +87,37 @@
 > `没有`
 
 - **请求示例**
-> `/index/ov`
+> `/index/online`
 
 - **返回结果**
-> `返回的online_detail中的key是epid(某一集的id)，value是在线人数`
+> 
 
 ```json
 {
     "code": 0,
     "msg": "OK",
-    "data": {
-        "online_detail": {
-            "1": 1,
-            "13": 1,
-            "51": 1
+    "data": [
+        {
+            "onlineCount": 1,
+            "bangumiName": "ElderDriverBroken♂Man",
+            "danmakuCount": 10,
+            "episodeViewCount": 248,
+            "epId": 13,
+            "epIndex": 1,
+            "bangumiId": 2,
+            "title": "ElderDriverBroken♂Man"
         },
-        "online_total": 3
-    }
+        {
+            "onlineCount": 2,
+            "bangumiName": "eee",
+            "danmakuCount": 0,
+            "episodeViewCount": 379,
+            "epId": 47,
+            "epIndex": 1,
+            "bangumiId": 22,
+            "title": "eee 第1集"
+        }
+    ]
 }
 ```
 
@@ -113,9 +127,6 @@
 {
     "code": 5001,
     "msg": "暂时没有人在观看视频",
-    "data": {
-        "online_detail": {},
-        "online_total": 0
-    }
+    "data": []
 }
 ```
