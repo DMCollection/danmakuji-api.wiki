@@ -100,7 +100,7 @@
 > `/index`
 
 - **返回结果**
->
+> `返回的online_detail中的key是epid(某一集的id)，value是在线人数`
 
 ```json
 {
