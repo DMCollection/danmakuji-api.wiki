@@ -69,7 +69,7 @@
             }
         ],
         "index_sentence": "AAABBB",
-        "watch_count": 1
+        "online_watch_count": 1
     }
 }
 ```
