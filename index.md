@@ -110,9 +110,11 @@
         "online_detail": {
             "1": 1,
             "13": 1,
-            "48": 1
+            "51": 1
         },
-        "online_total": "3"
+        "online_total": [
+            3
+        ]
     }
 }
 ```
