@@ -124,7 +124,7 @@
     "code": 5001,
     "msg": "暂时没有人在观看视频",
     "data": {
-        "online_detail": [],
+        "online_detail": {},
         "online_total": 0
     }
 }
