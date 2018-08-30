@@ -22,7 +22,7 @@
     "code": 0,
     "msg": "OK",
     "data": {
-        "ir": [
+        "index_recommend": [
             {
                 "id": 2,
                 "title": "小美真好看～小美我老婆",
@@ -31,18 +31,7 @@
                 "createTime": 1535560074000,
                 "modifyTime": 1535560406000,
                 "recommendStatus": "NORMAL",
-                "publisherId": 6,
-                "showIndex": true
-            },
-            {
-                "id": 5,
-                "title": "烂人的空间",
-                "linkUrl": "/#/user/13",
-                "imageUrl": "http://ws4.sinaimg.cn/large/7fa15162gy1fur1ezt0xfj21ri18gkjl.jpg",
-                "createTime": 1535560221000,
-                "modifyTime": 1535560221000,
-                "recommendStatus": "NORMAL",
-                "publisherId": 6,
+                "publisherId": 0,
                 "showIndex": true
             },
             {
@@ -53,7 +42,7 @@
                 "createTime": 1535560153000,
                 "modifyTime": 1535560153000,
                 "recommendStatus": "NORMAL",
-                "publisherId": 6,
+                "publisherId": 0,
                 "showIndex": true
             },
             {
@@ -64,7 +53,7 @@
                 "createTime": 1535560117000,
                 "modifyTime": 1535560117000,
                 "recommendStatus": "NORMAL",
-                "publisherId": 6,
+                "publisherId": 0,
                 "showIndex": true
             },
             {
@@ -75,15 +64,16 @@
                 "createTime": 1535559909000,
                 "modifyTime": 1535559909000,
                 "recommendStatus": "NORMAL",
-                "publisherId": 6,
+                "publisherId": 0,
                 "showIndex": true
             }
         ],
-        "is": "要是中文可咋整"
+        "index_sentence": "AAABBB",
+        "watch_count": 1
     }
 }
 ```
-## 获取在观看视频的在线用户数量列表
+## 获取在观看视频的在线用户数量列表（已废弃）
 
 > **说明！！必看！！** 为了减少发起的请求，将欢迎语跟推荐合并到一个请求上，ir是推荐列表，is是欢迎语
 
