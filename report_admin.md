@@ -1,3 +1,19 @@
+## 获取举报列表
+- **请求URL**
+> `/admin/reports`
+
+- **请求方式** 
+>**GET**
+
+- **请求参数**
+> 
+ | 请求参数      |     参数类型 | require |  参数说明   |
+| :-------- | :--------| :------ | :------
+pn | int | false | pagenumber
+ps | int | false | pageSize
+type|int|false|取值有3个(1:待处理，2：已处理：否决 3：已处理：采纳)
+
+
 ## 举报处理
 - **请求URL**
 > `/admin/reports/{reportId}`
