@@ -13,6 +13,37 @@ pn | int | false | pagenumber
 ps | int | false | pageSize
 type|int|false|取值有3个(1:待处理，2：已处理：否决 3：已处理：采纳)
 
+> **请求实例**
+> `/admin/reports?ps=1`
+
+```json
+{
+    "code": 0,
+    "msg": "OK",
+    "data": {
+        "reports": [
+            {
+                "handledTime": null,
+                "createTime": 1535898118000,
+                "handleStatus": "待处理",
+                "publisherUserId": 13,
+                "targetType": "回复",
+                "managerId": null,
+                "id": 6,
+                "content": "回复 @pltm：aea",
+                "reportReason": "辱骂"
+            }
+        ],
+        "page": {
+            "totalSize": 6,
+            "pageSize": 1,
+            "pageNumber": 1,
+            "allTotalSize": 0
+        }
+    }
+}
+```
+
 
 ## 举报处理
 - **请求URL**
